@@ -1,0 +1,35 @@
+name: attack
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - --extra-index-url https://download.pytorch.org/whl/cu118
+      - torch
+      - torchvision
+      - torchaudio
+      - accelerate
+      - anthropic
+      - openai
+      - google-genai
+      - transformers
+      - tokenizers
+      - huggingface-hub
+      - safetensors
+      - peft
+      - numpy
+      - pandas
+      - matplotlib
+      - seaborn
+      - pillow
+      - openpyxl
+      - pymongo
+      - requests
+      - python-dotenv
+      - pyyaml
+      - rich
+      - typer
+      - cryptography
+      - tenacity
+      - psutil
